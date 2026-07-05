@@ -14,6 +14,18 @@ For the full architecture and design decisions, see [`plan.md`](plan.md).
 
 ---
 
+## Screenshots
+
+**Kanban board** — columns per status, drag to move/reorder, task cards with title + description:
+
+![Task Manager board](assets/screenshots/board.png)
+
+**New Task modal** — create a task without leaving the board:
+
+![Add New Task modal](assets/screenshots/new-task-modal.png)
+
+---
+
 ## Features
 
 - Kanban board with a column per status (Pending / Completed)
