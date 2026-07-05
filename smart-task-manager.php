@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit; // Exit if accessed directly.
 }
 
-define( 'STM_VERSION', '1.11.1' );
+define( 'STM_VERSION', '1.11.2' );
 define( 'STM_PLUGIN_FILE', __FILE__ );
 define( 'STM_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'STM_PLUGIN_URL', plugin_dir_url( __FILE__ ) );

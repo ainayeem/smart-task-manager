@@ -105,18 +105,26 @@
    ===================================================================== */
 
 .stm-header {
+    position: relative;
     display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 16px;
-    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
     margin: 8px 0 2px;
+    text-align: center;
 }
 
 .stm-header__titles {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 4px;
+}
+
+.stm-header__actions {
+    position: absolute;
+    top: 0;
+    right: 0;
 }
 
 .stm-header__title {
@@ -723,6 +731,14 @@
 @media ( max-width: 600px ) {
     .stm-header__title {
         font-size: 20px;
+    }
+
+    .stm-header {
+        gap: 12px;
+    }
+
+    .stm-header__actions {
+        position: static;
     }
 
     .stm-create__viewport {
