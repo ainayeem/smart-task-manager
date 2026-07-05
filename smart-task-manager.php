@@ -3,7 +3,7 @@
  * Plugin Name:       Smart Task Manager
  * Plugin URI:        https://example.com/smart-task-manager
  * Description:       Adds a "Task Manager" admin page to create and track simple tasks (Pending/Completed).
- * Version:           1.11.0
+ * Version:           1.0.0
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Ashikul Islam Nayeem
