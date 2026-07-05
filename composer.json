@@ -1,0 +1,14 @@
+{
+    "name": "yourname/smart-task-manager",
+    "description": "A lightweight WordPress task manager admin page.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "SmartTaskManager\\": "includes/"
+        }
+    },
+    "require": {
+        "php": ">=7.4"
+    }
+}
